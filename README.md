@@ -1,8 +1,7 @@
-# Muhammad Iwa
+![Muhammad Iwa](hero-v6.svg)
 
-![profile](hero-v7.svg)
+**[muse-lab](https://github.com/muhammadiwa/muse-lab)** — multi-agent platform: agents, rooms, MCP tools, approvals. Go · React · TypeScript · PostgreSQL · MCP
 
-- muse-lab: https://github.com/muhammadiwa/muse-lab
-- LERIVO — private, in development
-- LinkedIn: https://linkedin.com/in/muhammadiwa
-- Website: https://muhammadiwa.my.id
+**LERIVO** — private, in development. Speaking-first English learning with realtime AI voice.
+
+[LinkedIn](https://linkedin.com/in/muhammadiwa) · [muhammadiwa.my.id](https://muhammadiwa.my.id)
